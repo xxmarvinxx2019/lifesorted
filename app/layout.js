@@ -1,14 +1,18 @@
+import Script from "next/script";
 import "./globals.css";
-
-export const metadata = {
-  title: "LifeSorted",
-  description: "Calm daily focus for life responsibilities",
-};
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className="bg-slate-50 text-slate-900 antialiased">
+      <head>
+        <Script
+          async
+          strategy="afterInteractive"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3824097166080016"
+          crossOrigin="anonymous"
+        />
+      </head>
+      <body className="min-h-screen bg-slate-50 flex flex-col">
         {children}
       </body>
     </html>

@@ -6,7 +6,7 @@ import { supabase } from "@/lib/supabase/client";
 import { calculatePriority, getPriorityReason } from "@/lib/priority";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import AdPlaceholder from "@/components/AdPlaceholder";
+import AdSense from "@/components/AdSense";
 
 const ITEMS_PER_PAGE = 5;
 
@@ -270,7 +270,12 @@ export default function DashboardPage() {
           )}
         </section>
 
-        {!isPremium && <AdPlaceholder />}
+        {!isPremium && (
+  <div className="mt-8">
+    <AdSense slot="1234567890" />
+  </div>
+)}
+
       </main>
       <Footer />
     </div>
